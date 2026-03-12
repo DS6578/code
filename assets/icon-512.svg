@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Orion Check-In icon">
+  <rect width="512" height="512" rx="128" fill="#FFFFFF"/>
+  <circle cx="256" cy="256" r="182" fill="#D50032"/>
+  <path d="M222 130h68v38l48 92c28 49-7 108-66 108h-32c-59 0-94-59-66-108l48-92v-38Z" fill="#FFFFFF"/>
+  <path d="M206 276h100" stroke="#D50032" stroke-width="28" stroke-linecap="round"/>
+  <path d="M222 322h68" stroke="#D50032" stroke-width="28" stroke-linecap="round"/>
+</svg>
