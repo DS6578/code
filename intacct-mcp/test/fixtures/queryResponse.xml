@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+  <control>
+    <status>success</status>
+    <senderid>testsender</senderid>
+    <controlid>test-control-id</controlid>
+    <uniqueid>false</uniqueid>
+    <dtdversion>3.0</dtdversion>
+  </control>
+  <operation>
+    <authentication>
+      <status>success</status>
+      <userid>testuser</userid>
+      <companyid>TestCo</companyid>
+    </authentication>
+    <result>
+      <status>success</status>
+      <function>query</function>
+      <controlid>query-GLACCOUNT-123</controlid>
+      <data listtype="GLACCOUNT" totalcount="3" count="3" numremaining="0">
+        <GLACCOUNT>
+          <ACCOUNTNO>1000</ACCOUNTNO>
+          <TITLE>Cash</TITLE>
+          <ACCOUNTTYPE>balancesheet</ACCOUNTTYPE>
+          <NORMALBALANCE>debit</NORMALBALANCE>
+          <CATEGORY>Current Assets</CATEGORY>
+          <STATUS>active</STATUS>
+        </GLACCOUNT>
+        <GLACCOUNT>
+          <ACCOUNTNO>4000</ACCOUNTNO>
+          <TITLE>Revenue</TITLE>
+          <ACCOUNTTYPE>incomestatement</ACCOUNTTYPE>
+          <NORMALBALANCE>credit</NORMALBALANCE>
+          <CATEGORY>Revenue</CATEGORY>
+          <STATUS>active</STATUS>
+        </GLACCOUNT>
+        <GLACCOUNT>
+          <ACCOUNTNO>5000</ACCOUNTNO>
+          <TITLE>Cost of Goods Sold</TITLE>
+          <ACCOUNTTYPE>incomestatement</ACCOUNTTYPE>
+          <NORMALBALANCE>debit</NORMALBALANCE>
+          <CATEGORY>Cost of Goods Sold</CATEGORY>
+          <STATUS>active</STATUS>
+        </GLACCOUNT>
+      </data>
+    </result>
+  </operation>
+</response>

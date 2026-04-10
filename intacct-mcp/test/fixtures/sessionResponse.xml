@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+  <control>
+    <status>success</status>
+    <senderid>testsender</senderid>
+    <controlid>test-control-id</controlid>
+    <uniqueid>false</uniqueid>
+    <dtdversion>3.0</dtdversion>
+  </control>
+  <operation>
+    <authentication>
+      <status>success</status>
+      <userid>testuser</userid>
+      <companyid>TestCo</companyid>
+      <locationid></locationid>
+      <sessiontimestamp>2024-03-15T10:30:00Z</sessiontimestamp>
+      <sessiontimeout>2024-03-15T11:00:00Z</sessiontimeout>
+    </authentication>
+    <result>
+      <status>success</status>
+      <function>getAPISession</function>
+      <controlid>getAPISession</controlid>
+      <data>
+        <api>
+          <sessionid>test-session-id-abc123</sessionid>
+          <endpoint>https://na1.intacct.com/ia/xml/xmlgw.phtml</endpoint>
+          <locationid></locationid>
+        </api>
+      </data>
+    </result>
+  </operation>
+</response>
